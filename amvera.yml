@@ -2,18 +2,12 @@ meta:
   environment: nodejs
   toolchain:
     name: npm
-    version: "20"
+    version: 20
+
 build:
-  skip: false
   additionalCommands: npx prisma generate && npm run build
-  artifacts:
-    "*": /
+
 run:
-  scriptName: null
-  scriptArguments: null
-  nodeArguments: null
-  command: npm run dev
+  command: npm start
+  containerPort: 80
   persistenceMount: /data
-  containerPort: "80"
-  singleton: false
-  zeroDowntime: true
