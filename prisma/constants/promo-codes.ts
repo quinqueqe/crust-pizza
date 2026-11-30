@@ -9,26 +9,14 @@ export const promoCodes = [
 	},
 	{
 		name: 'ktuis',
-		discount: 15,
-	},
-	{
-		name: 'ktuis99',
-		discount: 99,
+		discount: 50,
 	},
 	{
 		name: 'shulezhko',
-		discount: 100,
-	},
-	{
-		name: 'potato',
-		discount: 100,
+		discount: 50,
 	},
 	{
 		name: 'evgenii',
-		discount: 100,
-	},
-	{
-		name: 'evgeniii',
-		discount: 99,
+		discount: 50,
 	},
 ]
